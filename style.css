@@ -1,0 +1,224 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: rgb(255, 255, 255);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.phone {
+  position: relative;
+  background: rgb(30, 30, 30);
+  height: 502px;
+  width: 242px;
+  border-radius: 32px;
+  border: 4px solid rgb(4, 52, 88);
+  color: rgb(139, 139, 139);
+  box-shadow: 5px 5px 5px 0px;
+}
+
+.face-ID {
+  position: absolute;
+  background: rgb(30, 30, 30);
+  height: 21px;
+  width: 140px;
+  border-end-start-radius: 15px;
+  border-end-end-radius: 15px;
+  top: 7px;
+  left: 51px;
+}
+
+.camera {
+  position: absolute;
+  background: rgb(89, 89, 89);
+  height: 8px;
+  width: 8px;
+  border-radius: 15px;
+  top: 13px;
+  right: 94px;
+  z-index: 1;
+}
+
+.speaker {
+  position: absolute;
+  background: rgb(89, 89, 89);
+  height: 4px;
+  width: 28px;
+  border-radius: 15px;
+  top: 15px;
+  left: 105px;
+  z-index: 1;
+}
+
+.start-stop-button {
+  position: absolute;
+  background: rgb(4, 52, 88);
+  height: 70px;
+  width: 3px;
+  border-top-right-radius: 2px 2px;
+  border-bottom-right-radius: 2px 2px;
+  top: 116px;
+  left: 245px;
+}
+
+.silent-button {
+  position: absolute;
+  background: rgb(4, 52, 88);
+  height: 25px;
+  width: 3px;
+  border-top-left-radius: 2px 2px;
+  border-bottom-left-radius: 2px 2px;
+  top: 70px;
+  left: -6px;
+}
+
+.volume-button {
+  position: absolute;
+  background: rgb(4, 52, 88);
+  width: 3px;
+  height: 35px;
+  border-top-left-radius: 2px 2px;
+  border-bottom-left-radius: 2px 2px;
+  left: -6px;
+}
+
+.up {
+  top: 110px;
+}
+
+.down {
+  top: 150px;
+}
+
+main {
+  justify-items: center;
+  justify-content: center;
+  align-content: flex-end;
+  background: url(Images/12461199-iphone-12-mini-wallpaper-apple.png);
+  height: 490px;
+  width: 228px;
+  margin-top: 7px;
+  margin-left: 7px;
+  border-radius: 22px 22px 22px 22px;
+  background-size: cover;
+}
+
+.ios_icons {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 52px 54px 52px 52px;
+  grid-template-rows: 54px 54px 54px 284px;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  width: 36px;
+}
+
+.icon1,
+.icon2,
+.icon3,
+.icon4,
+.icon5,
+.icon6,
+.icon7,
+.icon8,
+.icon9,
+.icon10,
+.icon11,
+.icon12,
+.icon13,
+.icon14,
+.icon15,
+.icon16 {
+  transform: scale(1);
+  transition: transform 0.5s;
+}
+
+.icon1:hover,
+.icon2:hover,
+.icon3:hover,
+.icon4:hover,
+.icon5:hover,
+.icon6:hover,
+.icon7:hover,
+.icon8:hover, 
+.icon9:hover,
+.icon10:hover,
+.icon11:hover,
+.icon12:hover,
+.icon13:hover,
+.icon14:hover,
+.icon15:hover,
+.icon16:hover {
+  transform: scale(0.8);
+  transition: transform 0.5s;
+}
+
+p {
+  margin-block-start: -2px;
+  font-size: 7px;
+  font-family: sans-serif;
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+.menu_bar {
+  position: absolute;
+  background: rgba(19, 26, 55, 0.3);
+  height: 54px;
+  width: 214px;
+  bottom: 12px;
+  left: 14px;
+  border-radius: 18px;
+}
+
+.icon_bar1 {
+  position: absolute;
+  bottom: 5px;
+  left: 10px;
+  transform: scale(1);
+  transition: transform 0.5s;
+}
+
+.icon_bar2 {
+  position: absolute;
+  bottom: 5px;
+  left: 62px;
+  transform: scale(1);
+  transition: transform 0.5s;
+}
+
+.icon_bar3 {
+  position: absolute;
+  bottom: 5px;
+  right: 63px;
+  transform: scale(1);
+  transition: transform 0.5s;
+}
+
+.icon_bar4 {
+  position: absolute;
+  bottom: 5px;
+  right: 10px;
+  transform: scale(1);
+  transition: transform 0.5s;
+}
+
+.icon_bar1:hover,
+.icon_bar2:hover,
+.icon_bar3:hover,
+.icon_bar4:hover {
+  transform: scale(0.8);
+  transition: transform 0.5s;
+}
